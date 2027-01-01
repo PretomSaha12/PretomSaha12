@@ -13,8 +13,8 @@ Live since December 2026. Docker services on Ubuntu with no public ports, a key 
 `Docker Compose` `Linux` `Python` `FastAPI` `Tailscale` `Prometheus` `Grafana` `GitHub Actions`
 
 ### [Self-hosted photo cloud](https://github.com/PretomSaha12/self-hosted-photo-cloud)
-In progress. A private replacement for Google Photos on Ubuntu: Immich in Docker behind a default-deny firewall, with a 17-check health and security script, and the story of how Docker walks past that firewall. Reachable over HTTPS from my own devices only. Encrypted nightly backups are scripted and come next.
-`Immich` `Docker Compose` `Ubuntu` `UFW` `Tailscale` `systemd` `Bash`
+A private replacement for Google Photos on Ubuntu: Immich in Docker behind a default-deny firewall, with a 17-check health and security script, and the story of how Docker walks past that firewall. Reachable over HTTPS from my own devices only. Encrypted nightly backups go to a second Linux machine, with a tested restore.
+`Immich` `Docker Compose` `Ubuntu` `UFW` `Tailscale` `restic` `systemd` `Bash`
 
 ## Skills
 
