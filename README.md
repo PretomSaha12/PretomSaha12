@@ -20,7 +20,7 @@ A private replacement for Google Photos, with encrypted nightly backups to a sec
 
 | | |
 |---|---|
-| **Cloud and DevOps** | Docker Compose, GitHub Actions, Git, Linux (Ubuntu), Prometheus and Grafana, AWS (studying) |
+| **Cloud and DevOps** | AWS and Terraform (written and validated in CI, not deployed yet), Docker Compose, GitHub Actions, Git, Linux (Ubuntu), Prometheus and Grafana |
 | **Networking and security** | TCP/IP, VPN, Tailscale and WireGuard, access lists, UFW, least privilege |
 | **IT operations** | ServiceNow, ITIL 4, Active Directory, Microsoft 365, Entra ID, BitLocker, Windows 10 and 11 |
 | **Scripting** | Python, Bash, PowerShell, SQL, Power Automate |
